@@ -693,17 +693,6 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Запуск
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
         Как проходит запрос
       
     </span>
@@ -841,17 +830,6 @@
   <a href="#_1" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Запуск
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
         Как проходит запрос
       
     </span>
@@ -884,21 +862,7 @@
 <li><a href="school/">Классы, сотрудники и справочники</a></li>
 <li><a href="study/">Расписание, замены, оценки и аналитика</a></li>
 </ul>
-<h2 id="_1">Запуск</h2>
-<p>Нужны Node.js 20.19–20.x или от 22.12, npm, Python и PostgreSQL 16. На Mac из папки ЛР3 выполните:</p>
-<div class="highlight"><pre><span></span><code>python3<span class="w"> </span>-m<span class="w"> </span>venv<span class="w"> </span>.venv
-.venv/bin/python<span class="w"> </span>-m<span class="w"> </span>pip<span class="w"> </span>install<span class="w"> </span>-r<span class="w"> </span>requirements.txt
-./start.command
-</code></pre></div>
-<p>Скрипт запускает PostgreSQL, применяет миграции, загружает демонстрационные данные и запускает Django на порту 8003. В существующей базе используйте свою учётную запись. Для первого администратора в другом терминале из папки ЛР3 выполните:</p>
-<div class="highlight"><pre><span></span><code><span class="nv">DJANGO_SECRET_KEY</span><span class="o">=</span><span class="s2">"</span><span class="k">$(</span>cat<span class="w"> </span>.runtime/django-key<span class="k">)</span><span class="s2">"</span><span class="w"> </span>.venv/bin/python<span class="w"> </span>manage.py<span class="w"> </span>createsuperuser
-</code></pre></div>
-<p>В папке ЛР4 выполните:</p>
-<div class="highlight"><pre><span></span><code>npm<span class="w"> </span>ci
-npm<span class="w"> </span>run<span class="w"> </span>dev
-</code></pre></div>
-<p>Откройте <a href="http://127.0.0.1:5173/">клиент</a>. Для проверки выберите 7А, неделю 23 ноября 2026 года и вторую четверть. Команда <code>npm run build</code> собирает клиент в <code>dist/</code>. Для сборки документации выполните <code>python -m mkdocs build --strict</code> в окружении ЛР3 из каталога ЛР4.</p>
-<h2 id="_2">Как проходит запрос</h2>
+<h2 id="_1">Как проходит запрос</h2>
 <div class="highlight"><pre><span></span><code>Форма Vue → School.vue → api.js → Django REST Framework → PostgreSQL
 Таблица Vue ← обновлённые данные ← JSON ← сериализатор или функция отчёта
 </code></pre></div>
